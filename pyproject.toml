@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdqtl"
+version = "1.0.0"
+authors = [{name = "Momiao Xiong"}, {name = "Tao Xie"}]
+description = "Genotype-associated cross-covariance tests for longitudinal molecular data"
+license = {file = "LICENSE"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[tool.setuptools]
+packages = ["cdqtl"]

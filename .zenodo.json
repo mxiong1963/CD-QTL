@@ -1,0 +1,24 @@
+{
+  "title": "CD-QTL: Genotype-associated changes in cross-covariance across three observation times",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Python software and study workflows for comparing seven statistics for genotype-associated longitudinal responses in two reporters at three time points.",
+  "keywords": [
+    "quantitative trait loci",
+    "longitudinal gene expression",
+    "statistical genetics",
+    "cross-covariance"
+  ],
+  "creators": [
+    {
+      "name": "Xiong, Momiao",
+      "affiliation": "UTHealth Houston School of Public Health, Houston, TX, USA",
+      "orcid": "0000-0003-0635-5796"
+    },
+    {
+      "name": "Xie, Tao",
+      "affiliation": "Department of Immunology and Molecular Microbiology, School of Medicine, Texas Tech University Health Sciences Center, Lubbock, TX 79430, USA"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this version of CD-QTL when using the software."
+type: software
+title: "CD-QTL: Genotype-associated changes in cross-covariance across three observation times"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Xiong
+    given-names: Momiao
+    orcid: "https://orcid.org/0000-0003-0635-5796"
+    affiliation: "UTHealth Houston School of Public Health, Houston, TX, USA"
+  - family-names: Xie
+    given-names: Tao
+    affiliation: "Department of Immunology and Molecular Microbiology, School of Medicine, Texas Tech University Health Sciences Center, Lubbock, TX 79430, USA"
+keywords:
+  - quantitative trait loci
+  - longitudinal gene expression
+  - statistical genetics
+  - cross-covariance
