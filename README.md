@@ -52,4 +52,4 @@ The input URLs and integrity checks appear in the scripts. Upstream metadata and
 
 ## Citation
 
-Xiong M, Xie T. CD-QTL. Version 1.0.0. Computer software. MIT license. See CITATION.cff for full creator metadata. Cite the original data sources separately. Report issues with synthetic reproductions only.
+Xiong M, Xu T. CD-QTL. Version 1.0.0. Computer software. MIT license. See CITATION.cff for full creator metadata. Cite the original data sources separately. Report issues with synthetic reproductions only.

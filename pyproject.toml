@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cdqtl"
 version = "1.0.0"
-authors = [{name = "Momiao Xiong"}, {name = "Tao Xie"}]
+authors = [{name = "Momiao Xiong"}, {name = "Tao Xu"}]
 description = "Genotype-associated cross-covariance tests for longitudinal molecular data"
 license = {file = "LICENSE"}
 readme = "README.md"
